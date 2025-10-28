@@ -1,0 +1,46 @@
+# Funasr方言识别 ASR Engine Configuration
+# 支持多种方言识别
+NAME: funasr方言识别
+VERSION: "v0.0.1"
+DESC: "接入FunAsr方言识别服务"
+META: {
+  official: "https://github.com/modelscope/FunASR",
+  tips: "支持湖南多种方言的语音识别",
+  fee: "free",
+  infer_type: "stream"
+}
+PARAMETERS: [
+  {
+    name: "api_url",
+    description: "Funasr 方言识别 API URL",
+    type: "string",
+    required: false,
+    choices: [],
+    default: "ws://adh-funasr:10095"
+  },
+  {
+    name: "mode",
+    description: "Funasr方言识别模式",
+    type: "string",
+    required: false,
+    # 支持多种方言识别模式
+    choices: ["2pass", "online", "offline"],
+    default: "2pass"
+  },
+  {
+    name: "language",
+    description: "方言语言类型",
+    type: "string",
+    required: false,
+    # 支持的方言列表
+    choices: ["hn-cs", "hn-hy", "hn-sy", "hn-hh", "hn-yy"],
+    default: "hn-cs"
+  },
+  {
+    name: "hotwords",
+    description: "热词列表",
+    type: "string",
+    required: false,
+    default: ""
+  }
+]
