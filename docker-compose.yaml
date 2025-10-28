@@ -9,7 +9,7 @@ services:
       - /var/log/nginx:/var/log/nginx
     restart: always
     ports:
-      - "8880:80"
+      # - "8880:8880"
       - "8443:443"
   snaily-web:
     build:
