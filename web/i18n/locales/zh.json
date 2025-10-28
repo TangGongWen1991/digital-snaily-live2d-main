@@ -1,7 +1,7 @@
 {
   "Metadata": {
-    "title": "沐光而行",
-    "description": "沐光而行"
+    "title": "中国广电湖南网络股份有限公司",
+    "description": "中国广电湖南网络股份有限公司"
   },
   "Common": {
     "close": "关闭",
@@ -96,8 +96,6 @@
         "shareDifyTip": "本地部署的Dify无法分享!",
         "theme": "限定主题",
         "workspace": "我的空间",
-        "open": "开源项目",
-        "guide": "用户指南",
         "about": "关于我们"
       },
       "settings": {

@@ -23,6 +23,10 @@ class DifyApiAsr(BaseASREngine):
         API_KEY = paramters["api_key"]
         API_USERNAME = paramters["username"]
 
+        # 检查API_KEY是否为空
+        if not API_KEY:
+            raise RuntimeError("Dify API Key is required but not provided")
+
         headers = {
             'Authorization': f'Bearer {API_KEY}'
         }

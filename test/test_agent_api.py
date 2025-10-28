@@ -12,7 +12,7 @@ class Test_AGENT_API():
     # ======================== list ==========================
     @pytest.mark.asyncio(scope="session")
     async def test_list(self, version: str, client: AsyncClient):
-        url = f"/adh/agent/{version}/list"
+        url = f"/api/agent/{version}/list"
         resp = await client.get(url)
         assert resp.status_code == 200
         resp = resp.json()
@@ -23,7 +23,7 @@ class Test_AGENT_API():
     # ====================== repeater ========================
     @pytest.mark.asyncio(scope="session")
     async def test_repeater_text_infer(self, version: str, client: AsyncClient):
-        url = f"/adh/agent/{version}/infer"
+        url = f"/api/agent/{version}/infer"
         item = {
             "engine": "RepeaterAgent",
             "settings": {},

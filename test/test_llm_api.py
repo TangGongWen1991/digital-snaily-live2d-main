@@ -10,7 +10,7 @@ from httpx import AsyncClient
 class Test_LLM_API():
     # @pytest.mark.asyncio(scope="session")
     # async def test_baiduAPI_infer(self, version: str, client: AsyncClient):
-    #     url = f"/adh/llm/{version}/infer"
+    #     url = f"/api/llm/{version}/infer"
     #     item = {
     #         "engine": "BaiduAPI",
     #         "data": "你好",

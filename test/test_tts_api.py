@@ -14,7 +14,7 @@ from digitalHuman.utils.env import  OUTPUT_PATH
 class Test_TTS_API():
     # @pytest.mark.asyncio(scope="session")
     # async def test_baiduAPI_infer(self, version: str, client: AsyncClient):
-    #     url = f"/adh/tts/{version}/infer"
+    #     url = f"/api/tts/{version}/infer"
     #     item = {
     #         "engine": "BaiduAPI",
     #         "data": "欢迎来到数字人系统",
@@ -33,7 +33,7 @@ class Test_TTS_API():
     
     @pytest.mark.asyncio(scope="session")
     async def test_edgeAPI_infer(self, version, client):
-        url = f"/adh/tts/{version}/infer"
+        url = f"/api/tts/{version}/infer"
         item = {
             "engine": "EdgeAPI",
             "data": "欢迎来到数字人系统",

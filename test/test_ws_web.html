@@ -14,7 +14,7 @@
 </ul>
 
 <script>
-    var ws = new WebSocket("ws://0.0.0.0:8000/adh/common/v0/heartbeat");
+    var ws = new WebSocket("ws://0.0.0.0:8000/api/common/v0/heartbeat");
 
     ws.onmessage = function(event) {
         var messages = document.getElementById('messages')

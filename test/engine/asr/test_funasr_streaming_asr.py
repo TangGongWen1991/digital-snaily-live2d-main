@@ -46,11 +46,11 @@ async def asr_result(websocket: WebSocket):
         print(f"[识别结果传输]server -> client: {action}, {payload.decode('utf-8')}")
 
 async def main():
-    url = f"ws://127.0.0.1:8880/adh/asr/v0/engine/stream"
+    url = f"ws://0.0.0.0:8880/api/asr/v0/engine/stream"
     items = {
         "engine": "funasrStreaming",
         "config": {
-            "api_url": "ws://127.0.0.1:10095",
+            "api_url": "ws://0.0.0.0:10095",
         },
         "data": ""
     }

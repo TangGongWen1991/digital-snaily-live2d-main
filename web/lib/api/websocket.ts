@@ -187,7 +187,7 @@ export function createASRWebsocketClient(
         onError?: (error: Error) => void
     }
 ) {
-    const path = `/adh/asr/v0/engine/stream`;
+    const path = `/api/asr/v0/engine/stream`;
     const url = getWsUrl(path);
     return new WebsocketClient(
         url,

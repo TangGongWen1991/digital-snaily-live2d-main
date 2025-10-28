@@ -1,6 +1,6 @@
 # FROM python:3.10.15-bookworm
 # 使用阿里云镜像
-FROM registry.cn-hangzhou.aliyuncs.com/snaily-digital-human/python:3.10.15-bookworm
+FROM registry.cn-hangzhou.aliyuncs.com/awesome-digital-human/python:3.10.15-bookworm
 
 
 # 中文问题
@@ -21,7 +21,7 @@ RUN apt update \
   && rm -rf /var/lib/apt/lists/*
 
 # pip设置修改
-RUN pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple
+RUN pip config set global.index-url https://mirrors.aliyun.com/pypi/simple/
 
 # 添加代码
 ADD . /workspace

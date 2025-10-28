@@ -10,8 +10,10 @@ import "@/styles/globals.css";
 const inter = Inter({subsets: ['latin']});
 
 export const metadata: Metadata = {
-  title: '沐光而行',
-  icons: 'favicon.icon',
+  title: '中国广电湖南网络股份有限公司数字人',
+  icons: {
+    icon: 'favicon.ico',
+  },
 };
 
 export default async function RootLayout({

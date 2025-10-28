@@ -7,7 +7,7 @@ import { WebsocketClient } from "./websocket";
 
 const SERVER_VERSION = process.env.NEXT_PUBLIC_SERVER_VERSION;
 
-const BASE_PATH = "/adh"
+const BASE_PATH = "/api"
 // =========================== ASR APIs ===========================
 const ASR_PATH = BASE_PATH + `/asr/${SERVER_VERSION}`
 

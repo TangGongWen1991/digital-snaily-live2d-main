@@ -306,7 +306,7 @@ export class ASRWebSocketClient {
     private events: ASRWebSocketEvents;
     private finalTranscript = "";
 
-    constructor(serverUrl = "ws://localhost:8880/adh/stream_asr/v0/engine", events: ASRWebSocketEvents = {}) {
+    constructor(serverUrl = "ws://192.168.199.124:8880/api/stream_asr/v0/engine", events: ASRWebSocketEvents = {}) {
         this.serverUrl = serverUrl;
         this.events = events;
     }

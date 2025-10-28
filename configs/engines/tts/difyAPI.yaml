@@ -15,7 +15,7 @@ PARAMETERS: [
     type: "string",
     required: false,
     choices: [],
-    default: ""
+    default: "http://192.168.199.124/v1"
   },
   {
     name: "api_key",
@@ -23,7 +23,7 @@ PARAMETERS: [
     type: "string",
     required: false,
     choices: [],
-    default: ""
+    default: "app-skJSJiISKOm84zumg9U9niHn"
   },
   {
     name: "username",
@@ -31,6 +31,6 @@ PARAMETERS: [
     type: "string",
     required: false,
     choices: [],
-    default: ""
+    default: "tanggongwen"
   }
 ]

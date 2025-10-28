@@ -291,7 +291,7 @@ class FileAudioSource:
 class ASRWebSocketClient:
     """ASR WebSocket客户端"""
     
-    def __init__(self, server_url="ws://localhost:8880/adh/stream_asr/v0/engine"):
+    def __init__(self, server_url="ws://localhost:8880/api/stream_asr/v0/engine"):
         self.server_url = server_url
         self.websocket = None
         self.audio_source = None
@@ -676,7 +676,7 @@ async def test_interactive_streaming(server_url):
 def main():
     """主函数"""
     parser = argparse.ArgumentParser(description="ASR WebSocket客户端测试工具")
-    parser.add_argument("--server", default="ws://localhost:8880/adh/stream_asr/v0/engine",
+    parser.add_argument("--server", default="ws://0.0.0.0:8880/api/stream_asr/v0/engine",
                        help="WebSocket服务器地址")
     parser.add_argument("--mode", choices=["mic", "file", "interactive"], default="interactive",
                        help="测试模式: mic(麦克风定时) 或 file(文件) 或 interactive(交互式)")

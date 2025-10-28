@@ -12,7 +12,7 @@ from digitalHuman.protocol import *
 class Test_ASR_API():
     @pytest.mark.asyncio(scope="session")
     async def test_goodleAPI_infer(self, version: str, client: AsyncClient, wavAudioZh: str):
-        url = f"/adh/asr/{version}/infer"
+        url = f"/api/asr/{version}/infer"
         with open(wavAudioZh, "rb") as f:
             data = base64.b64encode(f.read()).decode('utf-8')
         item = {

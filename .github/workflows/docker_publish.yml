@@ -43,14 +43,14 @@ jobs:
             fi
           fi
 
-      - name: Build and push adhweb docker image
+      - name: Build and push snailyweb docker image
         run: |
           docker buildx create --use
-          docker buildx build --platform linux/amd64,linux/arm64 -t ${{secrets.ALIYUN_DOCKER_HUB_NAMESPACE}}/adh-web:${{ env.tag }} -f docker/adhWeb.Dockerfile . --push
-      - name: Build and push adhserver docker image
+          docker buildx build --platform linux/amd64,linux/arm64 -t ${{secrets.ALIYUN_DOCKER_HUB_NAMESPACE}}/snaily-web:${{ env.tag }} -f docker/SnailyWeb.Dockerfile . --push
+      - name: Build and push snailyserver docker image
         run: |
           docker buildx create --use
-          docker buildx build --platform linux/amd64,linux/arm64 -t ${{secrets.ALIYUN_DOCKER_HUB_NAMESPACE}}/adh-api:${{ env.tag }} -f docker/adhServer.Dockerfile . --push
+          docker buildx build --platform linux/amd64,linux/arm64 -t ${{secrets.ALIYUN_DOCKER_HUB_NAMESPACE}}/snaily-api:${{ env.tag }} -f docker/SnailyServer.Dockerfile . --push
 
 
           

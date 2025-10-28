@@ -6,6 +6,7 @@ const SERVER_PROTOCOL = process.env.NEXT_PUBLIC_SERVER_PROTOCOL;
 const SERVER_PORT = process.env.NEXT_PUBLIC_SERVER_PORT;
 
 export function getHost(): string {
+
   const SERVER_IP = process.env.NEXT_PUBLIC_SERVER_IP || globalThis.location?.hostname;
   let host = SERVER_PROTOCOL + "://" + SERVER_IP;
   // 非默认值端口显式添加

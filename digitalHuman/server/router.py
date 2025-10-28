@@ -30,7 +30,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-GLOABLE_PREFIX = "/adh"
+GLOABLE_PREFIX = "/api"
 # 路由
 app.include_router(commonRouter, prefix=GLOABLE_PREFIX, tags=["COMMON"])
 app.include_router(asrRouter, prefix=GLOABLE_PREFIX, tags=["ASR"])

@@ -8,13 +8,11 @@ import {
     DropdownTrigger, 
     Button
 } from "@heroui/react";
-import { GithubIcon } from '@/components/icons/github';
 import { 
     Cog8ToothIcon, 
     ChevronDownIcon, 
     Bars3Icon, 
     PhotoIcon, 
-    AcademicCapIcon
 } from "@heroicons/react/24/solid";
 import { useTranslations } from 'next-intl';
 import { SENTIO_GITHUB_URL, SENTIO_GUIDE_URL } from '@/lib/constants';
@@ -63,21 +61,7 @@ export function Items() {
                         {t('gallery')}
                     </DropdownItem>
 
-                    <DropdownItem 
-                        key="guide"
-                        startContent={<AcademicCapIcon className="size-6"/>}
-                        onPress={() => window.open(SENTIO_GUIDE_URL, '_blank')}
-                    >
-                        {t('guide')}
-                    </DropdownItem>
 
-                    <DropdownItem 
-                        key="open"
-                        startContent={<GithubIcon className="size-6"/>}
-                        onPress={() => window.open(SENTIO_GITHUB_URL, '_blank')}
-                    >
-                        {t('open')}
-                    </DropdownItem>
                 </DropdownMenu>
             </Dropdown>
             <Settings isOpen={isSettingsOpen} onClose={() => setIsSettingsOpen(false)}/>
