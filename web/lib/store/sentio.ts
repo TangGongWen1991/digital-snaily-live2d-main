@@ -45,7 +45,7 @@ export const useSentioBasicStore = create<SentioBasicState>()(
     persist(
         (set) => ({
             sound: true,
-            showThink: true,
+            showThink: false,
             lipFactor: CONSTANTS.SENTIO_LIPFACTOR_DEFAULT,
             setSound: (sound: boolean) => set((state) => ({ sound: sound })),
             setShowThink: (showThink: boolean) => set((state) => ({ showThink: showThink })),
