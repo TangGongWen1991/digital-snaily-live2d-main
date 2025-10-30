@@ -107,7 +107,7 @@ export function useAppConfig() {
         setBackground(null);
         setCharacter(null);
         setSound(true);
-        setShowThink(true);
+        setShowThink(false);
         setCurrentTheme(CONSTANTS.SENTIO_THENE_DEFAULT);
         setCurrentLipFactor(CONSTANTS.SENTIO_LIPFACTOR_DEFAULT);
         setChatMode(CONSTANTS.SENTIO_CHATMODE_DEFULT);
